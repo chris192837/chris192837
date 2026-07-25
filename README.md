@@ -10,7 +10,7 @@ Self-taught software developer. I build real, working projects end to end becaus
 
 ## 🛠️ Tech I work with
 
-Python · Flask · JavaScript · PostgreSQL · HTML/CSS · Git
+Python · Flask · PostgreSQL · Git
 
 ## 📫 Contact
 
