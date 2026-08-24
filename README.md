@@ -1,6 +1,6 @@
 # Hi, I'm Cristian 👋
 
-Self-taught software developer. I build real, working projects end to end because that's how I actually learn — I care about understanding the logic behind the code, not just getting something to run. Currently looking for a **Software Engineer internship** where I can keep growing alongside a team.
+Self-taught software developer. I build real, working projects end to end because that's how I actually learn — I care about understanding the logic behind the code, not just getting something to run. Currently looking for a **Junior Software Engineer internship** where I can keep growing alongside a team.
 
 ## 🔭 Projects
 
