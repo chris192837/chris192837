@@ -6,11 +6,11 @@ Self-taught software developer. I build real, working projects end to end becaus
 
 - **[db-lavorazioni](https://github.com/chris192837/db-lavorazioni)** — Flask web app to manage and track work orders (creation, status, reporting).
 - **[valentine-site](https://github.com/chris192837/valentine-site)** — Small full-stack app built with Flask and vanilla JS.
-- **Crypto Wallet Monitor** *(in progress)* — Flask + PostgreSQL + Web3.py service that tracks wallet balances and prices and sends email alerts. Publishing soon.
+- **[Monitor-Control](https://github.com/chris192837/Monitor-Control)** — Crypto Wallet Monitor: Flask + PostgreSQL + Web3.py service that tracks wallet balances and prices and sends email alerts.
 
 ## 🛠️ Tech I work with
 
-Python · Flask · PostgreSQL · Git
+Python · Flask · FastAPI · PostgreSQL · Git
 
 ## 📫 Contact
 
